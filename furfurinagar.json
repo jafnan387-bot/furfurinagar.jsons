@@ -1,2 +1,12 @@
 # furfurinagar.jsons
 FurfuriNagar City Plugin for Indian Bike Driving 3D
+{
+  "name": "FurfuriNagar",
+  "author": "FurfuriNagar Creator",
+  "version": "1.0",
+  "description": "Welcome to FurfuriNagar City",
+  "type": "city",
+  "sceneName": "FurfuriNagarScene",
+  "bundleUrl": "https://example.com/furfurinagar.bundle",
+  "imageUrl": "https://example.com/furfurinagar.png"
+}
